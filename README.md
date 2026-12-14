@@ -3,8 +3,7 @@
 <img src="https://raw.githubusercontent.com/zynowhere/zynowhere/main/resources/IMG.jpg" alt="Hello world">
 
 <p align="center">
-  
-  <img src="https://counter.kuber.studio/zynowhere/flip-clock/count.svg" alt="Visitor Count" />
+  <img src="https://counter.kuber.studio/zynowhere/hacker/count.svg" alt="Visitor Count" />
 </p>
 
 ## About me
