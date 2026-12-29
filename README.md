@@ -1,6 +1,6 @@
 # Hey there :wave:
 
-<img src="https://raw.githubusercontent.com/zynowhere/zynowhere/main/resources/IMG.jpg" alt="Hello world">
+<img src="https://raw.githubusercontent.com/zynowhere/zynowhere/main/resources/smartisan.png" alt="Hello world">
 
 <p align="center">
   <img src="https://counter.kuber.studio/zynowhere/hacker/count.svg" alt="Visitor Count" />
