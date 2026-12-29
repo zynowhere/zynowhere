@@ -21,7 +21,7 @@ This is
 
 ![](https://raw.githubusercontent.com/zynowhere/zynowhere/main/assets/github-contribution-grid-snake.svg) 
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=zynowhere&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="pigif's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zynowhere&layout=compact&theme=radical&hide_border=true" /></a> |
+| <a href="https://github.com/stats-organization/github-stats-extended"><img align="center" src="https://raw.githubusercontent.com/zynowhere/zynowhere/main/profile/stats.svg" alt="pigif's github stats" /></a> | <a href="https://github.com/stats-organization/github-stats-extended"><img align="center" src="https://raw.githubusercontent.com/zynowhere/zynowhere/main/profile/top-langs.svg" /></a> |
 | ------------- | ------------- |
 <!--
 ## Get in touch :coffee:
